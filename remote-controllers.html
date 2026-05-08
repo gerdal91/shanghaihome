@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Remote Controllers</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="header">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-name" data-company>Your Company</span>
+        <span class="logo-tagline" data-tagline>Premium Motor Solutions</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <div class="nav-dropdown">
+          <a href="products.html" class="active">Products ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="tubular-motors.html">⚙️ Tubular Motors (35mm)</a>
+            <a href="tubular-motors-45.html">⚙️ Tubular Motors (45mm)</a>
+            <a href="curtain-motors.html">🏠 Curtain Motors</a>
+            <a href="remote-controllers.html">📡 Remote Controllers</a>
+          </div>
+        </div>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="nav-cta">Enquiry Now</a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <div class="breadcrumb-inner">
+      <a href="index.html">Home</a><span class="breadcrumb-sep">›</span>
+      <a href="products.html">Products</a><span class="breadcrumb-sep">›</span>
+      <span>Remote Controllers</span>
+    </div>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="section-label">Remote Controller System</div>
+    <h1>Wireless Remote Controllers</h1>
+    <div class="divider"></div>
+    <p>433.92MHz rolling-code emitters in 1, 4, 5, and 15-channel variants. Strong anti-interference, long range up to 30m, high-quality imported chips — compatible with all our motor series.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <!-- Specs banner -->
+    <div style="background:var(--bg2);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;margin-bottom:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px">
+      <div style="text-align:center">
+        <div style="font-size:1.5rem;font-weight:700;color:var(--gold);font-family:'Playfair Display',serif">433.92</div>
+        <div style="font-size:.8rem;color:var(--text-muted);margin-top:4px">MHz Frequency</div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-size:1.5rem;font-weight:700;color:var(--gold);font-family:'Playfair Display',serif">30m</div>
+        <div style="font-size:.8rem;color:var(--text-muted);margin-top:4px">Open-air Range</div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-size:1.5rem;font-weight:700;color:var(--gold);font-family:'Playfair Display',serif">Rolling</div>
+        <div style="font-size:.8rem;color:var(--text-muted);margin-top:4px">Code Encryption</div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-size:1.5rem;font-weight:700;color:var(--gold);font-family:'Playfair Display',serif">1–15</div>
+        <div style="font-size:.8rem;color:var(--text-muted);margin-top:4px">Channels</div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-size:1.5rem;font-weight:700;color:var(--gold);font-family:'Playfair Display',serif">CE</div>
+        <div style="font-size:.8rem;color:var(--text-muted);margin-top:4px">FCC · RoHS</div>
+      </div>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-group="rc" data-filter="all">All</button>
+      <button class="filter-tab" data-group="rc" data-filter="emitter">📡 Emitters</button>
+      <button class="filter-tab" data-group="rc" data-filter="receiver">📶 Receivers</button>
+      <button class="filter-tab" data-group="rc" data-filter="switch">🔘 Switches</button>
+      <button class="filter-tab" data-group="rc" data-filter="sensor">🌦 Sensors</button>
+    </div>
+
+    <div class="products-grid" id="remoteGrid"></div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-label">Technology</div>
+      <h2>Why Our Remote System Stands Out</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card"><div class="feature-icon">🔐</div><h4>Rolling Code</h4><p>Dynamic encryption code changes with every press — preventing signal cloning and unauthorized access.</p></div>
+      <div class="feature-card"><div class="feature-icon">📶</div><h4>Anti-Interference</h4><p>433.92MHz band with premium imported chipset ensures reliable signal even in dense RF environments.</p></div>
+      <div class="feature-card"><div class="feature-icon">🔋</div><h4>Long Battery Life</h4><p>Ultra-low power design maximizes battery life — many models last years on a single battery.</p></div>
+      <div class="feature-card"><div class="feature-icon">🔗</div><h4>Universal Pairing</h4><p>Simple one-touch pairing process with all compatible motors — no tools or configuration software needed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-banner-inner">
+      <h2>Need Remote Controllers?</h2>
+      <p>Available individually or in bulk — OEM branding and custom configuration on request.</p>
+      <div class="cta-banner-actions">
+        <a href="contact.html" class="btn btn-white">Request a Quote →</a>
+        <a href="tubular-motors.html" class="btn btn-outline-white">View Tubular Motors</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-name" data-company>Your Company</span><span class="logo-tagline" data-tagline>Premium Motor Solutions</span></div>
+        <p>Specialized OEM manufacturer trusted across <span data-countries>50+</span> countries.</p>
+        <div class="footer-social"><a class="social-btn" href="#">f</a><a class="social-btn" href="#">in</a><a class="social-btn" href="#">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Products</h5><a href="tubular-motors.html">Tubular Motors 35mm</a><a href="tubular-motors-45.html">Tubular Motors 45mm</a><a href="curtain-motors.html">Curtain Motors</a><a href="remote-controllers.html">Remote Controllers</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h5>Contact</h5><div class="footer-contact-item">📧 <a href="#" data-email>info@yourcompany.com</a></div><div class="footer-contact-item">📞 <span data-phone></span></div></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2024</span> <span data-company>Your Company</span>. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script>
+  const remotes = getProductsByCategory('remote_controller');
+
+  renderProductCards(remotes, document.getElementById('remoteGrid'));
+
+  document.querySelectorAll('.filter-tab[data-group="rc"]').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.filter-tab[data-group="rc"]').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const f = tab.dataset.filter;
+      document.querySelectorAll('#remoteGrid .product-card').forEach(card => {
+        card.style.display = (f === 'all' || card.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

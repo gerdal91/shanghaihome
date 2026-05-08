@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Product Detail</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="header">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-name" data-company>Your Company</span>
+        <span class="logo-tagline" data-tagline>Premium Motor Solutions</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <div class="nav-dropdown">
+          <a href="products.html">Products ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="tubular-motors.html">⚙️ Tubular Motors (35mm)</a>
+            <a href="tubular-motors-45.html">⚙️ Tubular Motors (45mm)</a>
+            <a href="curtain-motors.html">🏠 Curtain Motors</a>
+            <a href="remote-controllers.html">📡 Remote Controllers</a>
+          </div>
+        </div>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="nav-cta">Enquiry Now</a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <div class="breadcrumb-inner">
+      <a href="index.html">Home</a><span class="breadcrumb-sep">›</span>
+      <a href="products.html">Products</a><span class="breadcrumb-sep">›</span>
+      <span id="breadcrumbProduct">Product</span>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div id="productDetail">
+      <p style="text-align:center;padding:80px 0;color:var(--text-muted)">Loading product…</p>
+    </div>
+  </div>
+</section>
+
+<!-- Related Products -->
+<section class="section" style="background:var(--bg2);padding-top:52px;padding-bottom:64px">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-label">Explore More</div>
+      <h2>Related Products</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="products-grid" id="relatedGrid"></div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-banner-inner">
+      <h2>Interested in This Product?</h2>
+      <p>Contact our team for pricing, availability and customisation options.</p>
+      <div class="cta-banner-actions">
+        <a href="contact.html" class="btn btn-white">Request a Quote →</a>
+        <a href="products.html" class="btn btn-outline-white">Browse All Products</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-name" data-company>Your Company</span>
+          <span class="logo-tagline" data-tagline>Premium Motor Solutions</span>
+        </div>
+        <p>Specialized OEM manufacturer trusted across <span data-countries>50+</span> countries.</p>
+        <div class="footer-social">
+          <a class="social-btn" href="#">f</a>
+          <a class="social-btn" href="#">in</a>
+          <a class="social-btn" href="#">ig</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Products</h5>
+        <a href="tubular-motors.html">Tubular Motors 35mm</a>
+        <a href="tubular-motors-45.html">Tubular Motors 45mm</a>
+        <a href="curtain-motors.html">Curtain Motors</a>
+        <a href="remote-controllers.html">Remote Controllers</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <div class="footer-contact-item">📧 <a href="#" data-email>info@yourcompany.com</a></div>
+        <div class="footer-contact-item">📞 <span data-phone></span></div>
+        <div class="footer-contact-item">📍 <span data-address></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2024</span> <span data-company>Your Company</span>. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // After main.js renders the product, show related products from same category
+  window.addEventListener('load', () => {
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id');
+    const product = id ? getProductById(id) : null;
+    if (product) {
+      const related = PRODUCTS.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
+      renderProductCards(related, document.getElementById('relatedGrid'));
+    }
+  });
+</script>
+</body>
+</html>

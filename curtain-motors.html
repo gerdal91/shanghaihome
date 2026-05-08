@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Curtain Motors</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="header">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-name" data-company>Your Company</span>
+        <span class="logo-tagline" data-tagline>Premium Motor Solutions</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <div class="nav-dropdown">
+          <a href="products.html" class="active">Products ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="tubular-motors.html">⚙️ Tubular Motors (35mm)</a>
+            <a href="tubular-motors-45.html">⚙️ Tubular Motors (45mm)</a>
+            <a href="curtain-motors.html">🏠 Curtain Motors</a>
+            <a href="remote-controllers.html">📡 Remote Controllers</a>
+          </div>
+        </div>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="nav-cta">Enquiry Now</a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <div class="breadcrumb-inner">
+      <a href="index.html">Home</a><span class="breadcrumb-sep">›</span>
+      <a href="products.html">Products</a><span class="breadcrumb-sep">›</span>
+      <span>Curtain Motors</span>
+    </div>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="section-label">Curtain Motor Series</div>
+    <h1>Curtain &amp; Bi-Directional Motors</h1>
+    <div class="divider"></div>
+    <p>Smart bi-directional curtain motors with WiFi, RS485 and 433MHz radio — controllable via smartphone, voice assistant or traditional remote. Built for homes, hotels and commercial spaces.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="products-grid" id="curtainGrid"></div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-label">Smart Features</div>
+      <h2>Intelligent Curtain Control</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card"><div class="feature-icon">📱</div><h4>Smartphone App</h4><p>iOS and Android app for full control from anywhere in the world.</p></div>
+      <div class="feature-card"><div class="feature-icon">🎙️</div><h4>Voice Control</h4><p>Compatible with Alexa and Google Home for hands-free operation.</p></div>
+      <div class="feature-card"><div class="feature-icon">⏰</div><h4>Schedule Timer</h4><p>Programme automatic open/close schedules for any day of the week.</p></div>
+      <div class="feature-card"><div class="feature-icon">🔗</div><h4>RS485 / BMS</h4><p>RS485 communication port for integration with building management systems.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-banner-inner">
+      <h2>Automate Your Curtains</h2>
+      <p>Contact us for pricing, compatibility questions and OEM branding options.</p>
+      <div class="cta-banner-actions">
+        <a href="contact.html" class="btn btn-white">Request a Quote →</a>
+        <a href="remote-controllers.html" class="btn btn-outline-white">View Remote Controllers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-name" data-company>Your Company</span><span class="logo-tagline" data-tagline>Premium Motor Solutions</span></div>
+        <p>Specialized OEM manufacturer trusted across <span data-countries>50+</span> countries.</p>
+        <div class="footer-social"><a class="social-btn" href="#">f</a><a class="social-btn" href="#">in</a><a class="social-btn" href="#">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Products</h5><a href="tubular-motors.html">Tubular Motors 35mm</a><a href="tubular-motors-45.html">Tubular Motors 45mm</a><a href="curtain-motors.html">Curtain Motors</a><a href="remote-controllers.html">Remote Controllers</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h5>Contact</h5><div class="footer-contact-item">📧 <a href="#" data-email>info@yourcompany.com</a></div><div class="footer-contact-item">📞 <span data-phone></span></div></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2024</span> <span data-company>Your Company</span>. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script>
+  renderProductCards(getProductsByCategory('curtain_motor'), document.getElementById('curtainGrid'));
+</script>
+</body>
+</html>

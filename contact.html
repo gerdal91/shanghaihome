@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="header">
+  <div class="container">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-name" data-company>Your Company</span>
+        <span class="logo-tagline" data-tagline>Premium Motor Solutions</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <div class="nav-dropdown">
+          <a href="products.html">Products ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="tubular-motors.html">⚙️ Tubular Motors (35mm)</a>
+            <a href="tubular-motors-45.html">⚙️ Tubular Motors (45mm)</a>
+            <a href="curtain-motors.html">🏠 Curtain Motors</a>
+            <a href="remote-controllers.html">📡 Remote Controllers</a>
+          </div>
+        </div>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="nav-cta active">Enquiry Now</a>
+      </div>
+      <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <div class="breadcrumb-inner">
+      <a href="index.html">Home</a><span class="breadcrumb-sep">›</span>
+      <span>Contact Us</span>
+    </div>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="section-label">Get in Touch</div>
+    <h1>Contact &amp; Enquiry</h1>
+    <div class="divider"></div>
+    <p>Have a question about a product, need a custom quote, or want to discuss OEM options? Our team responds within one business day.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Info card -->
+      <div class="contact-info-card">
+        <h3>Contact Information</h3>
+        <p>Reach us through any of the channels below — we're here to help.</p>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📧</div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value"><a href="#" data-email style="color:#fff">info@yourcompany.com</a></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-value" data-phone>+1 (000) 000-0000</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">💬</div>
+          <div>
+            <div class="contact-item-label">WhatsApp</div>
+            <div class="contact-item-value" id="waLink">Chat on WhatsApp</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Address</div>
+            <div class="contact-item-value" data-address>Your Address, City, Country</div>
+          </div>
+        </div>
+
+        <div style="margin-top:32px;padding-top:28px;border-top:1px solid rgba(255,255,255,.1)">
+          <div style="font-size:.75rem;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px">Certifications</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px" id="certChips"></div>
+        </div>
+      </div>
+
+      <!-- Contact form -->
+      <div class="contact-form-card">
+        <h3 style="margin-bottom:6px">Send Us an Enquiry</h3>
+        <p style="margin-bottom:28px;font-size:.9rem">Fill in the form below and we'll get back to you within one business day.</p>
+
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required placeholder="John">
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required placeholder="Smith">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="john@company.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (000) 000-0000">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company Name</label>
+            <input type="text" id="company" name="company" placeholder="Your Company Ltd.">
+          </div>
+
+          <div class="form-group">
+            <label for="country">Country</label>
+            <input type="text" id="country" name="country" placeholder="e.g. Germany">
+          </div>
+
+          <div class="form-group">
+            <label for="product">Product of Interest</label>
+            <select id="product" name="product">
+              <option value="">— Select a product category —</option>
+              <option value="35mm">Tubular Motors 35mm</option>
+              <option value="45mm">Tubular Motors 45mm</option>
+              <option value="curtain">Curtain Motors</option>
+              <option value="remote">Remote Controllers</option>
+              <option value="custom">Custom / OEM Solution</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Estimated Quantity</label>
+            <select id="quantity" name="quantity">
+              <option value="">— Select quantity range —</option>
+              <option value="sample">Sample (1–5 pcs)</option>
+              <option value="small">Small batch (6–100 pcs)</option>
+              <option value="medium">Medium batch (101–500 pcs)</option>
+              <option value="large">Large order (500+ pcs)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required placeholder="Please describe your requirements — torque range, application, installation type, or any specific questions…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+            Send Enquiry →
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ mini section -->
+<section class="section" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-label">Common Questions</div>
+      <h2>Frequently Asked Questions</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px">
+      <details style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center">Do you offer OEM manufacturing? <span style="color:var(--gold)">+</span></summary>
+        <p style="margin-top:14px;font-size:.9rem">Yes — we specialise in OEM production. We can customise torque, body length, colour, cable length, connectors and packaging. Contact us with your specifications for a tailored quotation.</p>
+      </details>
+      <details style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center">What is the minimum order quantity? <span style="color:var(--gold)">+</span></summary>
+        <p style="margin-top:14px;font-size:.9rem">We can supply samples for evaluation. For regular orders, MOQ varies by product — please contact us with your requirements and we'll advise accordingly.</p>
+      </details>
+      <details style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center">Which certifications do your products carry? <span style="color:var(--gold)">+</span></summary>
+        <p style="margin-top:14px;font-size:.9rem">Our motors and remote systems hold CE, TÜV, UL, CCC, FCC, R&amp;TTE and RoHS certifications. ISO 9001:2015 quality management system is applied across all production lines.</p>
+      </details>
+      <details style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center">What warranty do you provide? <span style="color:var(--gold)">+</span></summary>
+        <p style="margin-top:14px;font-size:.9rem">We provide a <span data-warranty>6</span>-year warranty on all our motors and remote control systems — one of the longest in the industry, backed by 14,000-cycle aging test approval.</p>
+      </details>
+      <details style="background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center">Do you ship internationally? <span style="color:var(--gold)">+</span></summary>
+        <p style="margin-top:14px;font-size:.9rem">Yes — we export to over <span data-countries>50</span> countries. We can arrange shipping via sea, air or courier depending on order size and urgency.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-name" data-company>Your Company</span><span class="logo-tagline" data-tagline>Premium Motor Solutions</span></div>
+        <p>Specialized OEM manufacturer trusted across <span data-countries>50+</span> countries.</p>
+        <div class="footer-social"><a class="social-btn" href="#">f</a><a class="social-btn" href="#">in</a><a class="social-btn" href="#">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Products</h5><a href="tubular-motors.html">Tubular Motors 35mm</a><a href="tubular-motors-45.html">Tubular Motors 45mm</a><a href="curtain-motors.html">Curtain Motors</a><a href="remote-controllers.html">Remote Controllers</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h5>Contact</h5><div class="footer-contact-item">📧 <a href="#" data-email>info@yourcompany.com</a></div><div class="footer-contact-item">📞 <span data-phone></span></div><div class="footer-contact-item">📍 <span data-address></span></div></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2024</span> <span data-company>Your Company</span>. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // WhatsApp link
+  const waLink = document.getElementById('waLink');
+  if (waLink && CONFIG.whatsapp) {
+    const num = CONFIG.whatsapp.replace(/\D/g,'');
+    waLink.innerHTML = `<a href="https://api.whatsapp.com/send?phone=${num}" target="_blank" style="color:#fff">+${num}</a>`;
+  }
+  // Cert chips
+  const certChips = document.getElementById('certChips');
+  if (certChips) {
+    CONFIG.certifications.forEach(c => {
+      certChips.innerHTML += `<span class="cert-chip" style="background:rgba(255,255,255,.1);color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.2)">${c}</span>`;
+    });
+  }
+</script>
+</body>
+</html>
